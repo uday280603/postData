@@ -1,0 +1,20 @@
+<div class="container mt-5">
+  <div class="row">
+    <div 
+    *ngFor="let post of postArr"
+    class="col-md-4 mb-4">
+        <div class="card h-100">
+      <div class="card-header"><h3>{{post.title}}</h3></div>
+      <div class="card-body">
+        <p>
+          {{post.body}}
+        </p>
+      </div>
+      <div class="card-footer d-flex justify-content-between">
+        <button class="btn btn-outline-primary btn-sm">Edit</button>
+        <button class="btn btn-outline-danger btn-sm">Delete</button>
+      </div>
+    </div>
+    </div>
+  </div>
+</div>
